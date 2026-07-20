@@ -1,0 +1,8 @@
+# Залежності й кеш
+node_modules/
+remotion/node_modules/
+remotion/out/
+remotion/.remotion/
+
+# macOS
+.DS_Store
