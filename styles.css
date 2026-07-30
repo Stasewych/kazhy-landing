@@ -366,6 +366,24 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .faq-a p { padding: 0 0 var(--sp-5); color: var(--text-dim); font-size: 16px; line-height: 1.6; max-width: 720px; }
 @media (prefers-reduced-motion: reduce) { .faq-a { transition: none; } }
 
+/* --- ChangeLog ---------------------------------------------------------- */
+#changelog .section-head { text-align: center; }
+.changelog { max-width: 760px; margin-left: auto; margin-right: auto; border-top: 1px solid var(--border); }
+.cl-item { display: flex; gap: var(--sp-6); padding: var(--sp-5) 0; border-bottom: 1px solid var(--border); }
+.cl-meta { flex: none; width: 118px; padding-top: 2px; }
+.cl-ver { display: inline-block; font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: #fff; background: var(--coral); border-radius: 6px; padding: 3px 8px; }
+.cl-date { display: block; margin-top: var(--sp-2); font-size: 13px; color: var(--text-mute); }
+.cl-body { min-width: 0; }
+.cl-lead { font-size: 17px; font-weight: 600; color: var(--text); }
+.cl-body ul { margin: var(--sp-3) 0 0; padding-left: 18px; list-style: disc; }
+.cl-body li { color: var(--text-dim); font-size: 16px; line-height: 1.6; padding: 4px 0; }
+.cl-body li::marker { color: var(--text-mute); }
+@media (max-width: 620px) {
+  .cl-item { flex-direction: column; gap: var(--sp-3); }
+  .cl-meta { width: auto; display: flex; align-items: center; gap: var(--sp-3); }
+  .cl-date { margin-top: 0; }
+}
+
 /* --- Фінальний CTA ------------------------------------------------------ */
 .final { text-align: center; position: relative; overflow: hidden; border-top: 1px solid var(--border-soft); }
 .final::after { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 600px; height: 400px; background: radial-gradient(50% 60% at 50% 0%, var(--coral-soft), transparent 70%); z-index: 0; }
